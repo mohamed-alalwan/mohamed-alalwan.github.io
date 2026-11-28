@@ -1,7 +1,7 @@
 ---
-title: Payment validation automation
+title: Employment document verification
 kicker: KPMG Bahrain · Document AI
-summary: Document extraction and payment checks that reduced manual monitoring workload.
+summary: Payslip and bank-statement extraction for a national employment programme, with less manual monitoring.
 organization: KPMG Bahrain
 period: During Dec 2023–Apr 2026 tenure
 focus: AI engineering & solution delivery
@@ -18,11 +18,11 @@ disclosure: Client details, datasets and employer-owned code are omitted. The fi
 
 ## The work
 
-Payment validation required extracting information from documents and monitoring the results. The team built a workflow that made those checks less manual.
+The project supported a national employment programme by checking information in payslips and bank statements. The team built a document-extraction and verification workflow to reduce manual review. This was document verification, rather than payment execution or settlement.
 
 ## My contribution
 
-As an AI engineer at KPMG Bahrain, I **helped deliver** the production solution. My work covered document extraction and how those values fed into the payment-validation workflow.
+As an AI engineer at KPMG Bahrain, I **helped deliver** the production solution. My contribution covered document extraction and the verification workflow that used the extracted values. The project is also described in my CV as payment-validation automation.
 
 Later, as a Senior Associate, I led separate projects and guided junior colleagues. That work covered requirements, solution design, implementation and deployment.
 
