@@ -31,10 +31,10 @@ export const projects: Project[] = [
     stack: ['Angular', 'NestJS', 'Python', 'REST APIs', 'Document extraction'], caseStudy: '/work/vendor-offer-extraction/', monogram: 'RFQ',
   },
   {
-    id: 'payment-validation', title: 'Payment validation automation', year: 'KPMG tenure',
+    id: 'payment-validation', title: 'Employment document verification', year: 'KPMG tenure',
     category: 'Professional', type: 'AI / business process', organization: 'KPMG Bahrain',
-    summary: 'Document extraction and payment checks with less manual monitoring.',
-    contribution: 'I helped deliver the production payment-validation solution as part of the KPMG team. The solution reached approximately 90% extraction accuracy and reduced manual monitoring workload by approximately 40%.',
+    summary: 'Payslip and bank-statement verification with less manual monitoring.',
+    contribution: 'I helped deliver a production document-verification solution for a national employment programme as part of the KPMG team. The solution reached approximately 90% extraction accuracy and reduced manual monitoring workload by approximately 40%.',
     stack: ['Document AI', 'Azure', 'Workflow design', 'Integration'], caseStudy: '/work/payment-validation/', monogram: 'K',
   },
   {
