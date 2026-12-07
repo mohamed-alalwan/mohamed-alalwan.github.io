@@ -7,10 +7,10 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
 <Base title={site.name} description={site.summary}>
   <section class="hero shell" id="about">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="eyebrow-line"></span> BAHRAIN · AI / SOFTWARE / DELIVERY</p>
-      <h1>AI full-stack engineer<br /><em>in Bahrain.</em></h1>
+      <p class="eyebrow"><span class="eyebrow-line"></span> {site.headline}</p>
+      <h1>Business analysis<br /><em>and solution delivery.</em></h1>
       <div class="hero-bottom">
-        <p class="hero-intro">I’m Mohamed Alalwan. I built AI features across the interface, APIs and Python services at <strong>Penny Software</strong>. My work connects document intelligence with real procurement workflows. Previously, I delivered enterprise AI projects at <strong>KPMG Bahrain</strong>, progressing to Senior Associate.</p>
+        <p class="hero-intro">I’m Mohamed Alalwan. I help teams understand how work gets done, turn stakeholder needs into requirements, and validate solutions with the people who use them. At <strong>KPMG Bahrain</strong>, I worked on client requirements, solution design and delivery. At <strong>Penny Software</strong>, I applied that experience to procurement workflows. Based in Bahrain and available to join immediately.</p>
         <div class="hero-links">
           <a class="hero-email" href={`mailto:${site.email}`}><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-mail" /></svg><span>{site.email}</span></a>
           <div class="hero-actions">
@@ -24,16 +24,16 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
   </section>
 
   <section class="role-evidence shell" aria-labelledby="role-evidence-title">
-    <div class="role-evidence-heading"><p class="section-label">ENGINEERING &amp; IMPLEMENTATION</p><h2 id="role-evidence-title">From requirements to working software.</h2><p>I combine hands-on development with technical analysis, integration and solution delivery.</p></div>
+    <div class="role-evidence-heading"><p class="section-label">BUSINESS ANALYSIS &amp; IMPLEMENTATION</p><h2 id="role-evidence-title">From business requirements to solutions people can use.</h2><p>I work across requirements, workflow analysis, implementation and validation.</p></div>
     <div class="evidence-columns">
-      <article><h3>Applied AI, shipped in a product</h3><p>Invoice Smart Scan and vendor-offer extraction at Penny connect Angular interfaces, NestJS APIs and Python AI services. Users review extracted information within the procurement workflow.</p><p class="evidence-stack">Python · TypeScript · Angular · NestJS · REST APIs</p><a class="text-link" href="/work/ai-smart-scan/">Read the Smart Scan case</a></article>
-      <article><h3>Technical analysis and delivery</h3><p>My enterprise project work includes requirements discussions, solution design, technical documentation, implementation and workflow validation. I have also guided junior colleagues on selected initiatives.</p><p class="evidence-stack">Requirements · Integration · Documentation · Validation</p><a class="text-link" href="/work/payment-validation/">Read the document-verification case</a></article>
+      <article><h3>Document verification for a national programme</h3><p>At KPMG Bahrain, I helped deliver a workflow for checking payslips and bank statements. Our team reached approximately 90% extraction accuracy and reduced manual monitoring by about 40%.</p><p class="evidence-stack">Requirements · Workflow design · Validation</p><a class="text-link" href="/work/payment-validation/">Read the document verification case</a></article>
+      <article><h3>Procurement workflow improvement</h3><p>At Penny Software, I delivered invoice mismatch review and vendor-offer extraction. Both put extracted information into an existing workflow so users could review it before acting on it.</p><p class="evidence-stack">Procurement · Documents · Systems integration</p><a class="text-link" href="/work/ai-smart-scan/">Read the invoice review case</a></article>
     </div>
   </section>
 
   <section class="section catalog-section" id="projects"><div class="shell">
-    <div class="section-heading catalog-heading"><div><span class="section-label">01 / PROJECTS</span><h2>Projects.</h2></div><p>Professional work is shown first. Use the filters to explore personal, community and earlier projects.</p></div>
-    <div class="catalog-toolbar"><div class="filter-group" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="Professional" aria-pressed="true">Professional <span>{professionalCount}</span></button><button type="button" class="filter" data-filter="Personal project" aria-pressed="false">Personal</button><button type="button" class="filter" data-filter="Community" aria-pressed="false">Community</button><button type="button" class="filter" data-filter="Earlier work" aria-pressed="false">Earlier work</button><button type="button" class="filter" data-filter="All" aria-pressed="false">All <span>{projects.length}</span></button></div><label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects or skills" autocomplete="off" /><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-search" /></svg></label></div>
+    <div class="section-heading catalog-heading"><div><span class="section-label">01 / PROJECTS</span><h2>Projects.</h2></div><p>Explore delivery work and an independent business analysis exercise using a fictional invoice workflow.</p></div>
+    <div class="catalog-toolbar"><div class="filter-group" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="Professional" aria-pressed="true">Professional <span>{professionalCount}</span></button><button type="button" class="filter" data-filter="Personal project" aria-pressed="false">Independent work</button><button type="button" class="filter" data-filter="Community" aria-pressed="false">Community</button><button type="button" class="filter" data-filter="Earlier work" aria-pressed="false">Earlier work</button><button type="button" class="filter" data-filter="All" aria-pressed="false">All <span>{projects.length}</span></button></div><label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects or skills" autocomplete="off" /><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-search" /></svg></label></div>
     <p class="result-count" id="result-count" aria-live="polite">Showing {professionalCount} projects</p>
     <div class="project-grid" id="project-grid">
       {projects.map((project, index) => <article class="project-card" hidden={project.category !== 'Professional'} data-category={project.category} data-search={`${project.title} ${project.type} ${project.organization} ${project.summary} ${project.stack.join(' ')}`.toLowerCase()}>
@@ -47,8 +47,8 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
   <section class="section experience-section shell" id="experience">
     <div class="section-heading"><div><span class="section-label">02 / EXPERIENCE</span><h2>Experience.</h2></div></div>
     <div class="experience-list">
-      <div><span>APR 2026 — NOV 2026</span><h3>AI Full-Stack Engineer</h3><strong>penny.</strong><p>Procurement product engineering across the interface, APIs and AI services.</p></div>
-      <div><span>DEC 2023 — APR 2026</span><h3>AI Engineer · Senior Associate</h3><strong>KPMG Bahrain</strong><p>Client AI delivery, solution design and project leadership.</p></div>
+      <div><span>APR 2026 — NOV 2026</span><h3>AI Full-Stack Engineer</h3><strong>penny.</strong><p>Procurement workflow delivery, invoice and vendor-offer processing, integration and quality assurance.</p></div>
+      <div><span>DEC 2023 — APR 2026</span><h3>AI Engineer · Senior Associate</h3><strong>KPMG Bahrain</strong><p>Client requirements, solution design, implementation and workflow validation.</p></div>
     </div>
   </section>
 
