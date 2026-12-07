@@ -17,6 +17,13 @@ export type Project = {
 // Earlier-project descriptions are adapted from Mohamed's existing portfolio.
 export const projects: Project[] = [
   {
+    id: 'payment-validation', title: 'Employment document verification', year: 'KPMG tenure',
+    category: 'Professional', type: 'AI / business process', organization: 'KPMG Bahrain',
+    summary: 'Payslip and bank-statement verification with less manual monitoring.',
+    contribution: 'I helped deliver a production document-verification solution for a national employment programme as part of the KPMG team. The solution reached approximately 90% extraction accuracy and reduced manual monitoring workload by approximately 40%.',
+    stack: ['Document AI', 'Azure', 'Workflow design', 'Integration'], caseStudy: '/work/payment-validation/', monogram: 'K',
+  },
+  {
     id: 'penny-smart-scan', title: 'AI Smart Scan', year: '2026',
     category: 'Professional', type: 'AI / full-stack', organization: 'penny.',
     summary: 'Invoice extraction and mismatch review inside a live procurement product.',
@@ -31,11 +38,11 @@ export const projects: Project[] = [
     stack: ['Angular', 'NestJS', 'Python', 'REST APIs', 'Document extraction'], caseStudy: '/work/vendor-offer-extraction/', monogram: 'RFQ',
   },
   {
-    id: 'payment-validation', title: 'Employment document verification', year: 'KPMG tenure',
-    category: 'Professional', type: 'AI / business process', organization: 'KPMG Bahrain',
-    summary: 'Payslip and bank-statement verification with less manual monitoring.',
-    contribution: 'I helped deliver a production document-verification solution for a national employment programme as part of the KPMG team. The solution reached approximately 90% extraction accuracy and reduced manual monitoring workload by approximately 40%.',
-    stack: ['Document AI', 'Azure', 'Workflow design', 'Integration'], caseStudy: '/work/payment-validation/', monogram: 'K',
+    id: 'invoice-review-analysis', title: 'Invoice exception review', year: '2026',
+    category: 'Personal project', type: 'Business analysis exercise', organization: 'Independent case study',
+    summary: 'A current-state workflow, proposed requirements and acceptance tests for a fictional invoice review process.',
+    contribution: 'I documented the current and proposed flows, compared alternatives and wrote acceptance scenarios using fictional data.',
+    stack: ['Process mapping', 'Requirements analysis', 'Acceptance criteria'], caseStudy: '/work/invoice-review-analysis/', monogram: 'BA',
   },
   {
     id: 'procurement-ai-assistant', title: 'Procurement AI Assistant', year: '2026',

@@ -4,5 +4,6 @@ export const site = {
   github: 'https://github.com/mohamed-alalwan',
   email: 'hello@mohamedalalwan.com',
   cv: '/Mohamed_Alalwan_CV.pdf',
-  summary: 'Mohamed Alalwan is an AI full-stack engineer in Bahrain. He built applied AI features at Penny Software, with experience in enterprise AI, API integration, technical analysis and solution delivery.',
+  headline: 'Digital Transformation | AI Consulting | Business Analysis & Technology Solutions | Ex-KPMG',
+  summary: 'Mohamed Alalwan works across business analysis, digital transformation and AI implementation in Bahrain, with previous delivery experience at KPMG Bahrain and Penny Software.',
 } as const;
