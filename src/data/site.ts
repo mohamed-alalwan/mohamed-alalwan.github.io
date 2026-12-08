@@ -5,5 +5,5 @@ export const site = {
   email: 'hello@mohamedalalwan.com',
   cv: '/Mohamed_Alalwan_CV.pdf',
   headline: 'Digital Transformation | AI Consulting | Business Analysis & Technology Solutions | Ex-KPMG',
-  summary: 'Mohamed Alalwan works across business analysis, digital transformation and AI implementation in Bahrain, with previous delivery experience at KPMG Bahrain and Penny Software.',
+  summary: 'Mohamed Alalwan is pursuing business analysis in Bahrain, drawing on client-facing consulting, AI engineering and full-stack development at KPMG Bahrain and Penny Software.',
 } as const;
