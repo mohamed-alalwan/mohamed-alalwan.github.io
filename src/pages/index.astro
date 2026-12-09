@@ -10,12 +10,25 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
       <p class="eyebrow"><span class="eyebrow-line"></span> {site.headline}</p>
       <h1>Business analysis<br /><em>and solution delivery.</em></h1>
       <div class="hero-bottom">
-        <p class="hero-intro">I’m Mohamed Alalwan, a Bahrain-based technology professional pursuing a full-time Business Analyst role. At <strong>KPMG Bahrain</strong>, I worked with clients on requirements and helped design, build and validate AI-enabled workflows. At <strong>Penny Software</strong>, I used AI engineering and full-stack development to improve invoice and vendor-offer review. I bring that experience to questions about feasibility, integrations and testing. Available to join immediately in Bahrain.</p>
+        <div class="hero-intro">
+          <p>I’m Mohamed Alalwan. I’m looking for a client-facing business analysis or transformation role in Bahrain. At <strong>KPMG Bahrain</strong>, I worked with clients on requirements and helped design, build and validate AI workflows. At <strong>Penny Software</strong>, I built AI features that helped procurement teams review invoices and supplier offers.</p>
+          <p>I’m also open to AI and full-stack engineering roles in Bahrain where experienced engineers review my work and I have time to learn the stack and take on more responsibility. Available to join immediately in Bahrain.</p>
+        </div>
         <div class="hero-links">
           <a class="hero-email" href={`mailto:${site.email}`}><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-mail" /></svg><span>{site.email}</span></a>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-folder" /></svg><span>Explore projects</span></a>
-            <a class="button button-secondary" href={site.cv} download="Mohamed_Alalwan_CV.pdf"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg><span>Download CV</span></a>
+            <a class="button button-primary" href={site.businessCv} download="Mohamed_Alalwan_Business_Analysis_CV.pdf">
+              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg>
+              <span>Business Analysis CV</span>
+            </a>
+            <a class="button button-secondary" href={site.engineeringCv} download>
+              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg>
+              <span>Engineering CV</span>
+            </a>
+            <a class="text-link hero-projects" href="#projects">
+              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-folder" /></svg>
+              <span>Explore projects</span>
+            </a>
           </div>
           <div class="hero-social"><a href={site.linkedin} target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-linkedin" /></svg><span>LinkedIn</span><svg aria-hidden="true" focusable="false" class="icon icon-small"><use href="#icon-arrow" /></svg></a><a href={site.github} target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-github" /></svg><span>Personal GitHub</span><svg aria-hidden="true" focusable="false" class="icon icon-small"><use href="#icon-arrow" /></svg></a></div>
         </div>
@@ -27,7 +40,7 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
     <div class="role-evidence-heading"><p class="section-label">BUSINESS ANALYSIS &amp; IMPLEMENTATION</p><h2 id="role-evidence-title">From business requirements to solutions people can use.</h2><p>I work across requirements, workflow analysis, implementation and validation.</p></div>
     <div class="evidence-columns">
       <article><h3>Document verification for a national programme</h3><p>At KPMG Bahrain, I helped deliver a workflow for checking payslips and bank statements. Our team reached approximately 90% extraction accuracy and reduced manual monitoring by about 40%.</p><p class="evidence-stack">Requirements · Workflow design · Validation</p><a class="text-link" href="/work/payment-validation/">Read the document verification case</a></article>
-      <article><h3>Procurement workflow improvement</h3><p>At Penny Software, I delivered invoice mismatch review and vendor-offer extraction. Both put extracted information into an existing workflow so users could review it before acting on it.</p><p class="evidence-stack">Procurement · Documents · Systems integration</p><a class="text-link" href="/work/ai-smart-scan/">Read the invoice review case</a></article>
+      <article><h3>Procurement workflow improvement</h3><p>At Penny Software, I delivered invoice mismatch review and vendor-offer extraction. I connected the Angular interface and NestJS APIs to a Python service so users could check the results within their procurement workflow.</p><p class="evidence-stack">Angular · TypeScript · NestJS · Python · REST APIs</p><a class="text-link" href="/work/ai-smart-scan/">Read the invoice review case</a></article>
     </div>
   </section>
 
