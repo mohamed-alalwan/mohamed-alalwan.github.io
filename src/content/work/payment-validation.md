@@ -16,16 +16,20 @@ color: orange
 disclosure: Client details, datasets and employer-owned code are omitted. The figures describe the team's solution.
 ---
 
-## The work
+## The problem
 
-The project supported a national employment programme by checking information in payslips and bank statements. The team built a document-extraction and verification workflow to reduce manual review. This was document verification, rather than payment execution or settlement.
+A national employment programme needed to check information in payslips and bank statements. Reviewing every document manually took time, so the team built a workflow that could extract the information needed for those checks.
 
-## My contribution
+## My role
 
-As an AI engineer at KPMG Bahrain, I **helped deliver** the production solution. My contribution covered document extraction and the verification workflow that used the extracted values. The project is also described in my CV as payment-validation automation.
+As an AI engineer at KPMG Bahrain, I helped deliver the production solution. I contributed to document extraction and the verification steps that used the extracted values. I describe this work in my CV as payment-validation automation.
 
-Later, as a Senior Associate, I led separate projects and guided junior colleagues. That work covered requirements, solution design, implementation and deployment.
+As a Senior Associate, I also led separate projects and guided junior colleagues through requirements, solution design, implementation and deployment.
 
-## Outcome
+## The design and its trade-offs
 
-The team delivered a solution that achieved approximately **90% extraction accuracy** and reduced manual monitoring workload by approximately **40%**.
+The Azure and Python solution used document intelligence to turn source documents into data the verification workflow could check. The team measured extraction accuracy and manual monitoring separately. This showed both the quality of the extracted data and its effect on the review workload.
+
+## Validation and outcome
+
+The team’s solution achieved approximately **90% extraction accuracy** and reduced manual monitoring workload by approximately **40%**.

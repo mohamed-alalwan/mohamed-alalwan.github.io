@@ -14,14 +14,18 @@ color: teal
 disclosure: No customer data, internal screenshots or employer-owned code are included.
 ---
 
-## The workflow
+## The problem
 
-The Bill module holds payment details, while the invoice arrives as an uploaded document. Reviewing the two means checking whether the values match.
+The Bill module holds payment details, while the invoice arrives as an uploaded document. Users need to spot differences between the invoice and the bill already stored in the system.
 
-## My contribution
+## My role
 
-I shipped **AI Smart Scan** for the Bill module at Penny Software. It extracts values from an uploaded invoice and helps users identify differences against bill data already in the system. I worked across the Angular interface, NestJS/TypeScript backend APIs and a separate Python AI service.
+I shipped **AI Smart Scan** for the Bill module at Penny Software. I connected the Angular interface and NestJS APIs to a separate Python AI service through REST APIs. I also contributed to testing and releases.
 
-## Outcome
+## The design and its trade-offs
 
-The feature is part of Penny Software's procurement product. Users can compare the extracted invoice values with the bill information already stored there.
+The service extracts invoice values and returns them to the Bill workflow. The interface helps users compare them with the stored bill data. Extraction speeds up the comparison, and the user can review visible differences before acting.
+
+## Validation and outcome
+
+The check this feature supports is whether an extracted invoice value matches the corresponding bill value. Smart Scan shipped in the live procurement product, where users can make that comparison within the existing Bill workflow.

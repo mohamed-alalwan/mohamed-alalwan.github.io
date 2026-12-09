@@ -3,7 +3,8 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/mohamed-alalwan/',
   github: 'https://github.com/mohamed-alalwan',
   email: 'hello@mohamedalalwan.com',
-  cv: '/Mohamed_Alalwan_CV.pdf',
-  headline: 'Digital Transformation | AI Consulting | Business Analysis & Technology Solutions | Ex-KPMG',
-  summary: 'Mohamed Alalwan is pursuing business analysis in Bahrain, drawing on client-facing consulting, AI engineering and full-stack development at KPMG Bahrain and Penny Software.',
+  businessCv: '/Mohamed_Alalwan_CV.pdf',
+  engineeringCv: '/Mohamed_Alalwan_Engineering_CV.pdf',
+  headline: 'Business Analysis & Digital Transformation | AI Engineering & Full-Stack Development | Ex-KPMG Bahrain',
+  summary: 'Mohamed Alalwan works across business analysis, digital transformation, AI engineering and full-stack development in Bahrain. His experience includes requirements and client delivery at KPMG Bahrain and software delivery at Penny Software.',
 } as const;

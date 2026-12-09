@@ -38,6 +38,10 @@
 .hero-links{min-width:0}
 .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
 .hero-actions .button{min-width:0;gap:12px;padding-inline:16px}
+.hero-actions .button .icon{flex:none}
+.hero-intro > p{margin:0}
+.hero-intro > p + p{margin-top:1rem}
+.hero-projects{grid-column:1 / -1;justify-self:start;display:inline-flex;align-items:center;gap:8px}
 .hero-social{margin-top:24px}
 .catalog-section{border-top:1px solid var(--line)}
 .catalog-heading{margin-bottom:34px}
