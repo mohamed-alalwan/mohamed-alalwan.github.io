@@ -36,7 +36,7 @@
 .hero-bottom{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(360px,.75fr);gap:clamp(45px,7vw,110px);align-items:start;margin-top:58px}
 .hero-intro{max-width:680px;margin:0}
 .hero-links{min-width:0}
-.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.hero-actions{display:grid;grid-template-columns:1fr;gap:12px;margin:0}
 .hero-actions .button{min-width:0;gap:12px;padding-inline:16px}
 .hero-actions .button .icon{flex:none}
 .hero-intro > p{margin:0}

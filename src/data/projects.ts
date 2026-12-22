@@ -38,13 +38,6 @@ export const projects: Project[] = [
     stack: ['Angular', 'NestJS', 'Python', 'REST APIs', 'Document extraction'], caseStudy: '/work/vendor-offer-extraction/', monogram: 'RFQ',
   },
   {
-    id: 'invoice-review-analysis', title: 'Invoice exception review', year: '2026',
-    category: 'Personal project', type: 'Business analysis exercise', organization: 'Independent case study',
-    summary: 'A current-state workflow, proposed requirements and acceptance tests for a fictional invoice review process.',
-    contribution: 'I documented the current and proposed flows, compared alternatives and wrote acceptance scenarios using fictional data.',
-    stack: ['Process mapping', 'Requirements analysis', 'Acceptance criteria'], caseStudy: '/work/invoice-review-analysis/', monogram: 'BA',
-  },
-  {
     id: 'procurement-ai-assistant', title: 'Procurement AI Assistant', year: '2026',
     category: 'Personal project', type: 'AI / analytics prototype', organization: 'Independent project',
     summary: 'A chat interface for asking questions about a public procurement dataset and exploring the results.',

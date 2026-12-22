@@ -8,7 +8,7 @@ focus: AI full-stack delivery
 tags: [Angular, NestJS, TypeScript, Python, REST APIs, Document AI]
 stats:
   - value: Shipped
-    label: Available in a live procurement SaaS product
+    label: Shipped in a procurement SaaS product in 2026
 order: 1
 color: teal
 disclosure: No customer data, internal screenshots or employer-owned code are included.
@@ -24,7 +24,7 @@ I shipped **AI Smart Scan** for the Bill module at Penny Software. I connected t
 
 ## The design and its trade-offs
 
-The service extracts invoice values and returns them to the Bill workflow. The interface helps users compare them with the stored bill data. Extraction speeds up the comparison, and the user can review visible differences before acting.
+The service extracts invoice values and returns them to the Bill workflow. The interface helps users compare them with the stored bill data and review visible differences before acting.
 
 ## Validation and outcome
 

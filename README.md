@@ -21,8 +21,8 @@ Before committing, run `npm run check` and `npm run build`. Open the local previ
 | Longer professional case study | `src/content/work/*.md` |
 | Name, social links and site summary | `src/data/site.ts` |
 | Experience and homepage introduction | `src/pages/index.astro` |
-| Business Analysis CV | `public/Mohamed_Alalwan_CV.pdf` (existing URL) |
-| Engineering CV | `public/Mohamed_Alalwan_Engineering_CV.pdf` |
+| Unified CV | `public/Mohamed_Alalwan_CV.pdf` (canonical download) |
+| Legacy CV link | `public/Mohamed_Alalwan_Engineering_CV.pdf` (identical public CV for existing links) |
 | Layout and styles | `src/components/`, `src/layouts/`, `src/styles/global.css` |
 
 Give each new project a unique `id`. Add an optional `caseStudy` path only when its Markdown page exists. Keep outcomes attributable and verifiable, and never commit employer code, confidential client details, private datasets or credentials. Check every external link and review the CV for personal information before publishing it.
