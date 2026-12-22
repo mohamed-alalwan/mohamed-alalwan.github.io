@@ -8,22 +8,18 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
   <section class="hero shell" id="about">
     <div class="hero-copy">
       <p class="eyebrow"><span class="eyebrow-line"></span> {site.headline}</p>
-      <h1>Business analysis<br /><em>and solution delivery.</em></h1>
+      <h1>AI engineering &amp;<br /><em>business analysis.</em></h1>
       <div class="hero-bottom">
         <div class="hero-intro">
-          <p>I’m Mohamed Alalwan. I’m looking for a client-facing business analysis or transformation role in Bahrain. At <strong>KPMG Bahrain</strong>, I worked with clients on requirements and helped design, build and validate AI workflows. At <strong>Penny Software</strong>, I built AI features that helped procurement teams review invoices and supplier offers.</p>
-          <p>I’m also open to AI and full-stack engineering roles in Bahrain where experienced engineers review my work and I have time to learn the stack and take on more responsibility. Available to join immediately in Bahrain.</p>
+          <p>I’m Mohamed Alalwan, a Bahrain-based technology professional with a background in AI engineering, software development and business systems analysis. At <strong>KPMG Bahrain</strong>, I progressed from Analyst to Senior Associate, working directly with clients on requirements, solution design, implementation and validation.</p>
+          <p>At <strong>Penny Software</strong>, I shipped AI features that helped procurement teams review invoices and supplier offers. I bring experience in enterprise systems integration, workflow automation and client-facing delivery. Available to join immediately in Bahrain.</p>
         </div>
         <div class="hero-links">
           <a class="hero-email" href={`mailto:${site.email}`}><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-mail" /></svg><span>{site.email}</span></a>
           <div class="hero-actions">
-            <a class="button button-primary" href={site.businessCv} download="Mohamed_Alalwan_Business_Analysis_CV.pdf">
+            <a class="button button-primary" href={site.cv} download="Mohamed_Alalwan_CV.pdf">
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg>
-              <span>Business Analysis CV</span>
-            </a>
-            <a class="button button-secondary" href={site.engineeringCv} download>
-              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg>
-              <span>Engineering CV</span>
+              <span>Download CV</span>
             </a>
             <a class="text-link hero-projects" href="#projects">
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-folder" /></svg>
@@ -37,7 +33,7 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
   </section>
 
   <section class="role-evidence shell" aria-labelledby="role-evidence-title">
-    <div class="role-evidence-heading"><p class="section-label">BUSINESS ANALYSIS &amp; IMPLEMENTATION</p><h2 id="role-evidence-title">From business requirements to solutions people can use.</h2><p>I work across requirements, workflow analysis, implementation and validation.</p></div>
+    <div class="role-evidence-heading"><p class="section-label">AI ENGINEERING &amp; BUSINESS SOLUTIONS</p><h2 id="role-evidence-title">From business requirements to solutions people can use.</h2><p>I work across requirements, workflow analysis, software implementation, integration and validation.</p></div>
     <div class="evidence-columns">
       <article><h3>Document verification for a national programme</h3><p>At KPMG Bahrain, I helped deliver a workflow for checking payslips and bank statements. Our team reached approximately 90% extraction accuracy and reduced manual monitoring by about 40%.</p><p class="evidence-stack">Requirements · Workflow design · Validation</p><a class="text-link" href="/work/payment-validation/">Read the document verification case</a></article>
       <article><h3>Procurement workflow improvement</h3><p>At Penny Software, I delivered invoice mismatch review and vendor-offer extraction. I connected the Angular interface and NestJS APIs to a Python service so users could check the results within their procurement workflow.</p><p class="evidence-stack">Angular · TypeScript · NestJS · Python · REST APIs</p><a class="text-link" href="/work/ai-smart-scan/">Read the invoice review case</a></article>
@@ -45,7 +41,7 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
   </section>
 
   <section class="section catalog-section" id="projects"><div class="shell">
-    <div class="section-heading catalog-heading"><div><span class="section-label">01 / PROJECTS</span><h2>Projects.</h2></div><p>Explore delivery work and an independent business analysis exercise using a fictional invoice workflow.</p></div>
+    <div class="section-heading catalog-heading"><div><span class="section-label">01 / PROJECTS</span><h2>Projects.</h2></div><p>Explore professional delivery, independent technology projects and community work.</p></div>
     <div class="catalog-toolbar"><div class="filter-group" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="Professional" aria-pressed="true">Professional <span>{professionalCount}</span></button><button type="button" class="filter" data-filter="Personal project" aria-pressed="false">Independent work</button><button type="button" class="filter" data-filter="Community" aria-pressed="false">Community</button><button type="button" class="filter" data-filter="Earlier work" aria-pressed="false">Earlier work</button><button type="button" class="filter" data-filter="All" aria-pressed="false">All <span>{projects.length}</span></button></div><label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects or skills" autocomplete="off" /><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-search" /></svg></label></div>
     <p class="result-count" id="result-count" aria-live="polite">Showing {professionalCount} projects</p>
     <div class="project-grid" id="project-grid">
@@ -61,7 +57,9 @@ const professionalCount = projects.filter((project) => project.category === 'Pro
     <div class="section-heading"><div><span class="section-label">02 / EXPERIENCE</span><h2>Experience.</h2></div></div>
     <div class="experience-list">
       <div><span>APR 2026 — NOV 2026</span><h3>AI Full-Stack Engineer</h3><strong>penny.</strong><p>Built and integrated document extraction into a procurement application using Python, Angular, NestJS and REST APIs. Shipped workflows for invoice mismatch and vendor-offer review.</p></div>
-      <div><span>DEC 2023 — APR 2026</span><h3>AI Engineer · Senior Associate</h3><strong>KPMG Bahrain</strong><p>Worked directly with clients on requirements and helped design, build and validate solutions using Python, TypeScript, Angular and Azure.</p></div>
+      <div><span>DEC 2023 — APR 2026</span><h3>AI Engineer · Senior Associate</h3><strong>KPMG Bahrain</strong><p>Progressed from Analyst to Associate to Senior Associate. Worked directly with clients on requirements and solution design, delivered AI and full-stack applications, and guided junior colleagues on selected projects.</p></div>
+      <div><span>APR 2023 — NOV 2023</span><h3>Software Engineer</h3><strong>Al Amthal Group</strong><p>Built web and mobile features, REST APIs and backend services using Angular, Ionic, Node.js and ASP.NET. Contributed to client-facing improvements, integrations, testing and troubleshooting.</p></div>
+      <div><span>JUL 2022 — JAN 2023</span><h3>IT Intern</h3><strong>Information &amp; eGovernment Authority</strong><p>Supported enterprise application development, testing, troubleshooting and operational workflows in a government technology environment.</p></div>
     </div>
   </section>
 

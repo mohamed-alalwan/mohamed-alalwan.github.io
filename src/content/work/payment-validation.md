@@ -22,13 +22,13 @@ A national employment programme needed to check information in payslips and bank
 
 ## My role
 
-As an AI engineer at KPMG Bahrain, I helped deliver the production solution. I contributed to document extraction and the verification steps that used the extracted values. I describe this work in my CV as payment-validation automation.
+As an AI engineer at KPMG Bahrain, I helped deliver the production solution. I contributed to document extraction and the verification steps that used the extracted values.
 
 As a Senior Associate, I also led separate projects and guided junior colleagues through requirements, solution design, implementation and deployment.
 
 ## The design and its trade-offs
 
-The Azure and Python solution used document intelligence to turn source documents into data the verification workflow could check. The team measured extraction accuracy and manual monitoring separately. This showed both the quality of the extracted data and its effect on the review workload.
+The Azure and Python solution used document intelligence to turn source documents into data the verification workflow could check. I resolved a production integration issue by tracing a date-format mismatch, normalizing valid dates and flagging ambiguous values for manual review. I helped verify the recovery of rejected records.
 
 ## Validation and outcome
 
