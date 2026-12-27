@@ -1,11 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
+import SkillTags from '../components/SkillTags.astro';
 import { site, certifications } from '../data/site';
 import { projects } from '../data/projects';
 const selected = ['payment-validation', 'mallats', 'procurement-ai-assistant', 'diabetes-awareness']
   .map(id => projects.find(project => project.id === id)!);
 ---
 <Base title={site.name} description={site.summary}>
+  <aside class="contact-rail" aria-label="Contact and social links">
+    <a href={`mailto:${site.email}`} aria-label="Email Mohamed"><svg class="icon" aria-hidden="true"><use href="#icon-mail" /></svg></a>
+    <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#icon-github" /></svg></a>
+    <a href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin" /></svg></a>
+  </aside>
+  <aside class="email-rail" aria-label="Email address"><a href={`mailto:${site.email}`}>{site.email}</a></aside>
   <section class="hero shell" id="about">
     <h1>Mohamed Alalwan</h1>
     <p class="professional-headline">{site.headline}</p>
@@ -15,9 +22,10 @@ const selected = ['payment-validation', 'mallats', 'procurement-ai-assistant', '
         <p>At <strong>KPMG Bahrain</strong>, I progressed from Analyst to Senior Associate, delivering internal and client-facing technology solutions across banking, finance, healthcare, tax and government. My work spans business requirements, solution design, software development, systems integration and stakeholder validation.</p>
       </div>
       <div class="intro-contact">
-        <a class="button button-primary" href={site.cv} download="Mohamed_Alalwan_CV.pdf"><svg aria-hidden="true" class="icon"><use href="#icon-download" /></svg><span>Download CV</span></a>
+        <a class="button button-primary outlined-action" href={site.cv} download="Mohamed_Alalwan_CV.pdf"><span>Download CV</span><svg aria-hidden="true" class="icon"><use href="#icon-download" /></svg></a>
+        <a class="button button-secondary" href="#projects"><span>Explore projects</span><svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow-down" /></svg></a>
         <a class="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
-        <div class="social-links"><a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={site.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+        <div class="social-links"><a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow" /></svg></a><a href={site.github} target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow" /></svg></a></div>
       </div>
     </div>
   </section>
@@ -25,42 +33,94 @@ const selected = ['payment-validation', 'mallats', 'procurement-ai-assistant', '
   <section class="section shell" id="experience">
     <h2>Professional experience</h2>
     <div class="career-list">
-      <article><time>Apr 2026 – Dec 2026</time><div><h3>Penny Software</h3><p class="career-role">AI Full-Stack Engineer</p><p>Shipped document extraction for invoice mismatch review and RFQ/vendor offers in an enterprise procurement SaaS product. Connected Angular and NestJS workflows to a Python AI service, integrated model providers including self-hosted models on GCP, and contributed to testing and releases. Prototyped MCP, semantic and image search.</p><p class="tech-text">TypeScript · MongoDB · Python · REST APIs · LangChain · LangSmith</p></div></article>
+      <article><time>Apr 2026 – Dec 2026</time><div><h3>Penny Software</h3><p class="career-role">AI Full-Stack Engineer</p><p>Shipped document extraction for invoice mismatch review and RFQ/vendor offers in an enterprise procurement SaaS product. Connected Angular and NestJS workflows to a Python AI service, integrated model providers including self-hosted models on GCP, and contributed to testing and releases. Prototyped MCP, semantic and image search.</p><SkillTags skills={['TypeScript', 'MongoDB', 'Python', 'REST APIs', 'LangChain', 'LangSmith']} /></div></article>
       <article><time>Dec 2023 – Apr 2026</time><div><h3>KPMG Bahrain</h3><p class="career-role">AI Engineer · Analyst to Senior Associate</p><p>Delivered internal and external technology solutions with clients and multidisciplinary teams, from requirements and architecture through development, integration and validation.</p>
         <div class="experience-columns">
-          <div><h4>Applied AI &amp; automation</h4><p>Document processing, job matching, research automation, information extraction and decision support across banking, finance, healthcare, tax and government.</p><p class="tech-text">Python · Azure AI · LangChain · RAG · Model evaluation</p></div>
-          <div><h4>Software &amp; solution delivery</h4><p>Full-stack applications, APIs, cloud architecture and OutSystems development. Led selected initiatives, coordinated delivery and guided junior colleagues.</p><p class="tech-text">Angular · React · Next.js · Node.js · Flask · Azure · Cosmos DB</p></div>
+          <div><h4>Applied AI &amp; automation</h4><p>Document processing, job matching, research automation, information extraction and decision support across banking, finance, healthcare, tax and government.</p><SkillTags skills={['Python', 'Azure AI', 'LangChain', 'RAG', 'Model evaluation']} /></div>
+          <div><h4>Software &amp; solution delivery</h4><p>Full-stack applications, APIs, cloud architecture and OutSystems development. Led selected initiatives, coordinated delivery and guided junior colleagues.</p><SkillTags skills={['Angular', 'React', 'Next.js', 'Node.js', 'Flask', 'Azure', 'Cosmos DB']} /></div>
         </div>
-        <a class="text-link" href="/work/payment-validation/">Read the document verification case ↗</a>
+        <a class="text-link" href="/work/payment-validation/">Read the document verification case <svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow-right" /></svg></a>
       </div></article>
-      <article><time>Apr 2023 – Nov 2023</time><div><h3>Al Amthal Group</h3><p class="career-role">Software Engineer</p><p>Built web and mobile features, REST APIs and backend services for marketplace, real-estate and messaging products. Contributed to integrations, customer-facing improvements, testing and troubleshooting.</p><p class="tech-text">Angular · Ionic · Node.js · ASP.NET · C#</p></div></article>
+      <article><time>Apr 2023 – Nov 2023</time><div><h3>Al Amthal Group</h3><p class="career-role">Software Engineer</p><p>Built web and mobile features, REST APIs and backend services for marketplace, real-estate and messaging products. Contributed to integrations, customer-facing improvements, testing and troubleshooting.</p><SkillTags skills={['Angular', 'Ionic', 'Node.js', 'ASP.NET', 'C#']} /></div></article>
       <article><time>Jul 2022 – Jan 2023</time><div><h3>Information &amp; eGovernment Authority</h3><p class="career-role">IT Intern</p><p>Supported enterprise application development, testing, troubleshooting and government IT operations.</p></div></article>
     </div>
     <div class="career-development"><h3>Professional development</h3><p class="career-role">Dec 2026 – Present</p><p>Ongoing learning in applied AI, automation, business analysis and software engineering. Earned Microsoft Certified: AI Transformation Leader in December 2026.</p></div>
   </section>
 
   <section class="section shell" id="projects">
-    <div class="section-title"><h2>Selected work</h2><a class="text-link" href="/work/">View all {projects.length} projects ↗</a></div>
-    <div class="selected-grid">
+    <div class="section-title">
+      <h2>Selected work</h2>
+      <div class="project-controls">
+        <a class="text-link" href="/work/">View all {projects.length} projects <svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow-right" /></svg></a>
+        <div class="carousel-controls" aria-label="Browse selected work">
+          <button type="button" data-carousel-prev aria-label="Previous projects" disabled><svg aria-hidden="true" class="icon"><use href="#icon-chevron-left" /></svg></button>
+          <button type="button" data-carousel-next aria-label="Next projects"><svg aria-hidden="true" class="icon"><use href="#icon-chevron-right" /></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="selected-grid project-carousel" id="selected-projects" aria-label="Selected projects">
       {selected.map(project => <article class="selected-project">
         <p class="project-org">{project.organization} · {project.year}</p>
         <h3>{project.title}</h3>
         <p>{project.id === 'payment-validation' ? 'Helped deliver production payslip and bank-statement verification. The team achieved approximately 90% extraction accuracy and reduced manual monitoring by approximately 40%.' : project.summary}</p>
-        <p class="tech-text">{project.stack.join(' · ')}</p>
-        <a class="text-link" href={project.caseStudy ?? `/work/#${project.id}`}>{project.caseStudy ? 'Read case study' : 'View project'} ↗</a>
+        <SkillTags skills={project.stack} />
+        <a class="text-link" href={project.caseStudy ?? `/work/#${project.id}`}>{project.caseStudy ? 'Read case study' : 'View project'} <svg aria-hidden="true" focusable="false" class="icon link-arrow"><use href="#icon-arrow-right" /></svg></a>
       </article>)}
     </div>
   </section>
 
   <section class="section shell" id="education">
     <h2>Education &amp; certifications</h2>
-    <div class="education-grid">
-      <div><h3>Certifications</h3><ul class="credential-list">{certifications.map(cert => <li><div>{cert.name}{cert.link && <a class="credential-link" href={cert.link} target="_blank" rel="noopener noreferrer">Microsoft credential details ↗</a>}</div><time>{cert.date}</time></li>)}</ul></div>
-      <div><h3>Education</h3><ul class="credential-list"><li><div>Bachelor of Information and Communications Technology (Programming)<small>Bahrain Polytechnic</small></div><time>Feb 2023</time></li><li><div>Software Engineering Immersive<small>General Assembly</small></div><time>Apr 2023</time></li></ul></div>
+    <div class="credential-group">
+      <h3>Certifications</h3>
+      <div class="certification-grid">
+        {certifications.map(cert => <article class="credential-card">
+          <div class="credential-card-meta">
+            <time>{cert.date}</time>
+            <svg aria-hidden="true" focusable="false" class="icon credential-icon"><use href="#icon-certificate" /></svg>
+          </div>
+          <h4>{cert.name}</h4>
+        </article>)}
+      </div>
+    </div>
+    <div class="credential-group education-group">
+      <h3>Education</h3>
+      <div class="education-cards">
+        <article class="credential-card education-card">
+          <div class="credential-card-meta"><time>Feb 2023</time><svg aria-hidden="true" focusable="false" class="icon credential-icon"><use href="#icon-education" /></svg></div>
+          <h4>Bachelor of Information and Communications Technology (Programming)</h4>
+          <p>Bahrain Polytechnic</p>
+        </article>
+        <article class="credential-card education-card">
+          <div class="credential-card-meta"><time>Apr 2023</time><svg aria-hidden="true" focusable="false" class="icon credential-icon"><use href="#icon-education" /></svg></div>
+          <h4>Software Engineering Immersive</h4>
+          <p>General Assembly</p>
+        </article>
+      </div>
     </div>
   </section>
 
   <script>
+    const carousel = document.querySelector<HTMLElement>('.project-carousel');
+    const previous = document.querySelector<HTMLButtonElement>('[data-carousel-prev]');
+    const next = document.querySelector<HTMLButtonElement>('[data-carousel-next]');
+    if (carousel && previous && next) {
+      const updateButtons = () => {
+        previous.disabled = carousel.scrollLeft <= 2;
+        next.disabled = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 2;
+      };
+      const move = (direction: number) => {
+        const card = carousel.querySelector<HTMLElement>('article');
+        if (!card) return;
+        const gap = parseFloat(getComputedStyle(carousel).columnGap) || 0;
+        carousel.scrollBy({ left: direction * (card.offsetWidth + gap), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      };
+      previous.addEventListener('click', () => move(-1));
+      next.addEventListener('click', () => move(1));
+      carousel.addEventListener('scroll', updateButtons, { passive: true });
+      new ResizeObserver(updateButtons).observe(carousel);
+      updateButtons();
+    }
     // Preserve the previous full-catalogue URL shared by older case studies.
     if (new URLSearchParams(location.search).get('projects') === 'all') location.replace('/work/');
   </script>
