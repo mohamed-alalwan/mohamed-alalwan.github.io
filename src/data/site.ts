@@ -9,7 +9,7 @@ export const site = {
 } as const;
 
 export const certifications = [
-  { name: 'Microsoft Certified: AI Transformation Leader', date: '25 Dec 2026', link: 'https://learn.microsoft.com/credentials/certifications/ai-transformation-leader/' },
+  { name: 'Microsoft Certified: AI Transformation Leader', date: '2026' },
   { name: 'Microsoft Certified: Azure AI Engineer Associate', date: '2025' },
   { name: 'OutSystems Mobile Developer Specialist', date: '2024' },
   { name: 'OutSystems Associate Reactive Developer', date: '2023' },

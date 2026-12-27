@@ -1,0 +1,7 @@
+---
+interface Props { skills: string[] }
+const { skills } = Astro.props;
+---
+<ul class="skill-tags" aria-label="Technologies and skills">
+  {skills.map(skill => <li>{skill}</li>)}
+</ul>
