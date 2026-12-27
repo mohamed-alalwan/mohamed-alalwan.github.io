@@ -84,7 +84,6 @@ section[id], article[id] { scroll-margin-top: 110px; }
 .location-label { margin-bottom: 10px; color: var(--muted); font-size: .9rem; font-weight: 650; }
 .hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.3rem); letter-spacing: -.06em; margin: 0 0 13px; }
 .professional-headline { color: var(--copper); font-family: var(--display); font-size: clamp(1.05rem, 2.3vw, 1.45rem); font-weight: 700; line-height: 1.5; margin-bottom: 24px; }
-.professional-headline span { padding-inline: 3px; }
 .intro-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 270px); gap: 42px; align-items: start; }
 .hero-intro { font-size: 1.05rem; line-height: 1.7; }
 .intro-contact { display: grid; gap: 15px; justify-items: start; }
@@ -94,21 +93,20 @@ section[id], article[id] { scroll-margin-top: 110px; }
 .social-links a { color: var(--muted); font-size: .925rem; text-decoration: underline; text-underline-offset: 4px; padding-block: 6px; }
 .social-links a:hover, .main-nav a:hover { color: var(--copper); }
 
-.featured-experience { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--copper); padding: 26px 28px; }
-.experience-title { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-.experience-title h3 { font-size: 1.65rem; margin: 0 0 2px; }
-.experience-title p { color: var(--copper); font-weight: 650; margin: 0; }
-.experience-title > span, .career-list time { color: var(--muted); font-size: .9rem; }
-.feature-intro { margin: 20px 0; color: var(--muted); line-height: 1.65; }
-.experience-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; border-top: 1px solid var(--line); padding-top: 20px; }
-.experience-columns h4, .career-list h4 { font-size: 1.06rem; margin: 0 0 6px; }
-.experience-columns p, .career-list p { color: var(--muted); margin: 0 0 10px; line-height: 1.65; }
+.career-list time { color: var(--muted); font-size: .9rem; padding-top: 5px; }
+.career-list h3, .career-development h3 { font-size: 1.3rem; letter-spacing: -.025em; margin: 0 0 3px; }
+.experience-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 14px; }
+.experience-columns h4 { font-size: 1.02rem; margin: 0 0 4px; }
+.experience-columns p, .career-list p, .career-development p { color: var(--muted); margin: 0 0 8px; line-height: 1.6; }
+.career-list .career-role, .career-development .career-role { color: var(--copper); font-weight: 650; margin-bottom: 10px; }
 .tech-text, .experience-columns .tech-text, .career-list .tech-text { font-size: .875rem; color: var(--copper); line-height: 1.6; }
-.featured-experience .text-link { margin-top: 14px; }
-.timeline-heading { margin: 34px 0 12px; font-size: 1.2rem; letter-spacing: -.02em; }
-.career-list article { display: grid; grid-template-columns: 185px 1fr; gap: 15px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.career-list .text-link { margin-top: 6px; }
+.career-list article { display: grid; grid-template-columns: 185px 1fr; gap: 15px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.career-list article:first-child { padding-top: 0; }
 .career-list article:last-child { border-bottom: 0; }
 .career-list p:last-child { margin-bottom: 0; }
+.career-development { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 4px; }
+.career-development p:last-child { margin-bottom: 0; }
 
 .section-title { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
 .section-title h2 { margin: 0; }
@@ -159,9 +157,9 @@ section[id], article[id] { scroll-margin-top: 110px; }
   .social-links { gap: 14px; }
   .hero-intro { font-size: 1rem; line-height: 1.65; }
   .section { padding-block: 33px; }
-  .featured-experience { padding: 19px; }
   .experience-columns, .career-list article, .selected-grid, .education-grid, .archive-list { grid-template-columns: 1fr; gap: 14px; }
   .career-list article { gap: 5px; }
+  .career-list time { padding-top: 0; }
   .selected-project { padding: 20px; }
   .archive-section { padding-top: 0; }
   .footer-meta { margin-top: 25px; }
