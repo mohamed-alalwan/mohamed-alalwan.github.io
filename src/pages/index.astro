@@ -1,114 +1,72 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site } from '../data/site';
+import { site, certifications } from '../data/site';
 import { projects } from '../data/projects';
-const professionalCount = projects.filter((project) => project.category === 'Professional').length;
+const selected = ['payment-validation', 'mallats', 'procurement-ai-assistant', 'diabetes-awareness']
+  .map(id => projects.find(project => project.id === id)!);
 ---
 <Base title={site.name} description={site.summary}>
   <section class="hero shell" id="about">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="eyebrow-line"></span> {site.headline}</p>
-      <h1>AI engineering &amp;<br /><em>business analysis.</em></h1>
-      <div class="hero-bottom">
-        <div class="hero-intro">
-          <p>I’m Mohamed Alalwan, a Bahrain-based technology professional with a background in AI engineering, software development and business systems analysis. At <strong>KPMG Bahrain</strong>, I progressed from Analyst to Senior Associate, working directly with clients on requirements, solution design, implementation and validation.</p>
-          <p>At <strong>Penny Software</strong>, I shipped AI features that helped procurement teams review invoices and supplier offers. I bring experience in enterprise systems integration, workflow automation and client-facing delivery. Available to join immediately in Bahrain.</p>
-        </div>
-        <div class="hero-links">
-          <a class="hero-email" href={`mailto:${site.email}`}><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-mail" /></svg><span>{site.email}</span></a>
-          <div class="hero-actions">
-            <a class="button button-primary" href={site.cv} download="Mohamed_Alalwan_CV.pdf">
-              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-download" /></svg>
-              <span>Download CV</span>
-            </a>
-            <a class="text-link hero-projects" href="#projects">
-              <svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-folder" /></svg>
-              <span>Explore projects</span>
-            </a>
-          </div>
-          <div class="hero-social"><a href={site.linkedin} target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-linkedin" /></svg><span>LinkedIn</span><svg aria-hidden="true" focusable="false" class="icon icon-small"><use href="#icon-arrow" /></svg></a><a href={site.github} target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-github" /></svg><span>Personal GitHub</span><svg aria-hidden="true" focusable="false" class="icon icon-small"><use href="#icon-arrow" /></svg></a></div>
-        </div>
+    <p class="location-label">Bahrain</p>
+    <h1>Mohamed Alalwan</h1>
+    <p class="professional-headline">AI Engineering <span>·</span> Full-Stack Development <span>·</span> Business Analysis</p>
+    <div class="intro-layout">
+      <div class="hero-intro">
+        <p>I'm a Bahrain-based technology professional with over three years of experience in AI engineering, full-stack development and business analysis.</p>
+        <p>At <strong>KPMG Bahrain</strong>, I progressed from Analyst to Senior Associate, delivering internal and client-facing technology solutions across banking, finance, healthcare, tax and government. My work spans business requirements, solution design, software development, systems integration and stakeholder validation.</p>
+      </div>
+      <div class="intro-contact">
+        <a class="button button-primary" href={site.cv} download="Mohamed_Alalwan_CV.pdf"><svg aria-hidden="true" class="icon"><use href="#icon-download" /></svg><span>Download CV</span></a>
+        <a class="contact-email" href={`mailto:${site.email}`}>{site.email}</a>
+        <div class="social-links"><a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={site.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
       </div>
     </div>
   </section>
 
-  <section class="role-evidence shell" aria-labelledby="role-evidence-title">
-    <div class="role-evidence-heading"><p class="section-label">AI ENGINEERING &amp; BUSINESS SOLUTIONS</p><h2 id="role-evidence-title">From business requirements to solutions people can use.</h2><p>I work across requirements, workflow analysis, software implementation, integration and validation.</p></div>
-    <div class="evidence-columns">
-      <article><h3>Document verification for a national programme</h3><p>At KPMG Bahrain, I helped deliver a workflow for checking payslips and bank statements. Our team reached approximately 90% extraction accuracy and reduced manual monitoring by about 40%.</p><p class="evidence-stack">Requirements · Workflow design · Validation</p><a class="text-link" href="/work/payment-validation/">Read the document verification case</a></article>
-      <article><h3>Procurement workflow improvement</h3><p>At Penny Software, I delivered invoice mismatch review and vendor-offer extraction. I connected the Angular interface and NestJS APIs to a Python service so users could check the results within their procurement workflow.</p><p class="evidence-stack">Angular · TypeScript · NestJS · Python · REST APIs</p><a class="text-link" href="/work/ai-smart-scan/">Read the invoice review case</a></article>
+  <section class="section shell" id="experience">
+    <h2>Professional experience</h2>
+    <article class="featured-experience">
+      <div class="experience-title"><div><h3>KPMG Bahrain</h3><p>AI Engineer · Analyst to Senior Associate</p></div><span>Dec 2023 – Apr 2026</span></div>
+      <p class="feature-intro">Delivered internal and external technology solutions with clients and multidisciplinary teams, from requirements and architecture through development, integration and validation.</p>
+      <div class="experience-columns">
+        <div><h4>Applied AI &amp; automation</h4><p>Document processing, job matching, research automation, information extraction and decision support across banking, finance, healthcare, tax and government.</p><p class="tech-text">Python · Azure AI · LangChain · RAG · Model evaluation</p></div>
+        <div><h4>Software &amp; solution delivery</h4><p>Full-stack applications, APIs, cloud architecture and OutSystems development. Led selected initiatives, coordinated delivery and guided junior colleagues.</p><p class="tech-text">Angular · React · Next.js · Node.js · Flask · Azure · Cosmos DB</p></div>
+      </div>
+      <a class="text-link" href="/work/payment-validation/">Read the document verification case ↗</a>
+    </article>
+    <h3 class="timeline-heading">Career history</h3>
+    <div class="career-list">
+      <article><time>Dec 2026 – Present</time><div><h4>Professional Development</h4><p>Ongoing learning in applied AI, automation, business analysis and software engineering. Earned Microsoft Certified: AI Transformation Leader in December 2026.</p></div></article>
+      <article><time>Apr 2026 – Dec 2026</time><div><h4>AI Full-Stack Engineer · Penny Software</h4><p>Shipped document extraction for invoice mismatch review and RFQ/vendor offers in an enterprise procurement SaaS product. Connected Angular and NestJS workflows to a Python AI service, integrated model providers including self-hosted models on GCP, and contributed to testing and releases. Prototyped MCP, semantic and image search.</p><p class="tech-text">TypeScript · MongoDB · Python · REST APIs · LangChain · LangSmith</p></div></article>
+      <article><time>Dec 2023 – Apr 2026</time><div><h4>AI Engineer · KPMG Bahrain</h4><p>Analyst → Associate → Senior Associate.</p></div></article>
+      <article><time>Apr 2023 – Nov 2023</time><div><h4>Software Engineer · Al Amthal Group</h4><p>Built web and mobile features, REST APIs and backend services for marketplace, real-estate and messaging products. Contributed to integrations, customer-facing improvements, testing and troubleshooting.</p><p class="tech-text">Angular · Ionic · Node.js · ASP.NET · C#</p></div></article>
+      <article><time>Jul 2022 – Jan 2023</time><div><h4>IT Intern · Information &amp; eGovernment Authority</h4><p>Supported enterprise application development, testing, troubleshooting and government IT operations.</p></div></article>
     </div>
   </section>
 
-  <section class="section catalog-section" id="projects"><div class="shell">
-    <div class="section-heading catalog-heading"><div><span class="section-label">01 / PROJECTS</span><h2>Projects.</h2></div><p>Explore professional delivery, independent technology projects and community work.</p></div>
-    <div class="catalog-toolbar"><div class="filter-group" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="Professional" aria-pressed="true">Professional <span>{professionalCount}</span></button><button type="button" class="filter" data-filter="Personal project" aria-pressed="false">Independent work</button><button type="button" class="filter" data-filter="Community" aria-pressed="false">Community</button><button type="button" class="filter" data-filter="Earlier work" aria-pressed="false">Earlier work</button><button type="button" class="filter" data-filter="All" aria-pressed="false">All <span>{projects.length}</span></button></div><label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects or skills" autocomplete="off" /><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-search" /></svg></label></div>
-    <p class="result-count" id="result-count" aria-live="polite">Showing {professionalCount} projects</p>
-    <div class="project-grid" id="project-grid">
-      {projects.map((project, index) => <article class="project-card" hidden={project.category !== 'Professional'} data-category={project.category} data-search={`${project.title} ${project.type} ${project.organization} ${project.summary} ${project.stack.join(' ')}`.toLowerCase()}>
-        <div class="project-cover" aria-hidden="true"><span>{String(index+1).padStart(2,'0')}</span><strong>{project.monogram}</strong><small>{project.type}</small></div>
-        <div class="project-content"><div class="project-meta"><span>{project.organization}</span><span>{project.year}</span></div><h3>{project.title}</h3><p>{project.summary}</p>{project.caseStudy ? <a class="detail-trigger" href={project.caseStudy}><span>Read case study</span><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-arrow" /></svg></a> : <button type="button" class="detail-trigger" data-project={project.id}><span>View details</span><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-arrow" /></svg></button>}</div>
+  <section class="section shell" id="projects">
+    <div class="section-title"><h2>Selected work</h2><a class="text-link" href="/work/">View all {projects.length} projects ↗</a></div>
+    <div class="selected-grid">
+      {selected.map(project => <article class="selected-project">
+        <p class="project-org">{project.organization} · {project.year}</p>
+        <h3>{project.title}</h3>
+        <p>{project.id === 'payment-validation' ? 'Helped deliver production payslip and bank-statement verification. The team achieved approximately 90% extraction accuracy and reduced manual monitoring by approximately 40%.' : project.summary}</p>
+        <p class="tech-text">{project.stack.join(' · ')}</p>
+        <a class="text-link" href={project.caseStudy ?? `/work/#${project.id}`}>{project.caseStudy ? 'Read case study' : 'View project'} ↗</a>
       </article>)}
     </div>
-    <p class="empty-state" id="empty-state" hidden>No projects match that search. Try another title or technology.</p>
-  </div></section>
+  </section>
 
-  <section class="section experience-section shell" id="experience">
-    <div class="section-heading"><div><span class="section-label">02 / EXPERIENCE</span><h2>Experience.</h2></div></div>
-    <div class="experience-list">
-      <div><span>DEC 2026 — PRESENT</span><h3>Professional Development</h3><strong>Bahrain</strong><p>Continuing professional development in applied AI, automation, business analysis and software engineering.</p></div>
-      <div><span>APR 2026 — DEC 2026</span><h3>AI Full-Stack Engineer</h3><strong>penny.</strong><p>Built and integrated document extraction into a procurement application using Python, Angular, NestJS and REST APIs. Shipped workflows for invoice mismatch and vendor-offer review.</p></div>
-      <div><span>DEC 2023 — APR 2026</span><h3>AI Engineer · Senior Associate</h3><strong>KPMG Bahrain</strong><p>Progressed from Analyst to Associate to Senior Associate. Worked directly with clients on requirements and solution design, delivered AI and full-stack applications, and guided junior colleagues on selected projects.</p></div>
-      <div><span>APR 2023 — NOV 2023</span><h3>Software Engineer</h3><strong>Al Amthal Group</strong><p>Built web and mobile features, REST APIs and backend services using Angular, Ionic, Node.js and ASP.NET. Contributed to client-facing improvements, integrations, testing and troubleshooting.</p></div>
-      <div><span>JUL 2022 — JAN 2023</span><h3>IT Intern</h3><strong>Information &amp; eGovernment Authority</strong><p>Supported enterprise application development, testing, troubleshooting and operational workflows in a government technology environment.</p></div>
+  <section class="section shell" id="education">
+    <h2>Education &amp; certifications</h2>
+    <div class="education-grid">
+      <div><h3>Certifications</h3><ul class="credential-list">{certifications.map(cert => <li><div>{cert.name}{cert.link && <a class="credential-link" href={cert.link} target="_blank" rel="noopener noreferrer">Microsoft credential details ↗</a>}</div><time>{cert.date}</time></li>)}</ul></div>
+      <div><h3>Education</h3><ul class="credential-list"><li><div>Bachelor of Information and Communications Technology (Programming)<small>Bahrain Polytechnic</small></div><time>Feb 2023</time></li><li><div>Software Engineering Immersive<small>General Assembly</small></div><time>Apr 2023</time></li></ul></div>
     </div>
   </section>
 
-  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button type="button" class="dialog-close" aria-label="Close project details"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-close" /></svg></button><div class="dialog-cover" aria-hidden="true"><span id="dialog-type"></span><strong id="dialog-monogram"></strong><span id="dialog-year"></span></div><div class="dialog-copy"><p class="section-label" id="dialog-category"></p><h2 id="dialog-title"></h2><p class="dialog-org" id="dialog-org"></p><p id="dialog-contribution"></p><h3>Tools &amp; focus</h3><div class="tag-list" id="dialog-stack"></div><div class="dialog-links" id="dialog-links"></div></div></div></dialog>
-
-  <script define:vars={{ projects }}>
-    const dialog = document.querySelector('#project-dialog');
-    const lookup = new Map(projects.map((project) => [project.id, project]));
-    let lastTrigger;
-    const setText = (selector, value) => { document.querySelector(selector).textContent = value; };
-    document.querySelectorAll('[data-project]').forEach((button) => button.addEventListener('click', () => {
-      const project = lookup.get(button.dataset.project);
-      if (!project) return;
-      lastTrigger = button;
-      setText('#dialog-type', project.type); setText('#dialog-monogram', project.monogram);
-      setText('#dialog-year', project.year); setText('#dialog-category', project.category);
-      setText('#dialog-title', project.title); setText('#dialog-org', project.organization);
-      setText('#dialog-contribution', project.contribution);
-      const tags = document.querySelector('#dialog-stack'); tags.replaceChildren();
-      project.stack.forEach((name) => { const tag = document.createElement('span'); tag.textContent = name; tags.append(tag); });
-      const links = document.querySelector('#dialog-links'); links.replaceChildren();
-      if (project.caseStudy) { const a = document.createElement('a'); a.href = project.caseStudy; a.textContent = 'Read case study'; links.append(a); }
-      (project.links || []).forEach(({ label, url }) => { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = label; links.append(a); });
-      dialog.showModal(); document.body.classList.add('dialog-open');
-    }));
-    document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => { document.body.classList.remove('dialog-open'); lastTrigger?.focus(); });
-    const filters = [...document.querySelectorAll('[data-filter]')];
-    const cards = [...document.querySelectorAll('.project-card')];
-    const search = document.querySelector('#project-search');
-    let activeFilter = new URL(location.href).searchParams.get('projects') === 'all' ? 'All' : 'Professional';
-    const updateProjects = () => {
-      const query = search.value.trim().toLowerCase(); let visible = 0;
-      cards.forEach((card) => { const show = (activeFilter === 'All' || card.dataset.category === activeFilter) && card.dataset.search.includes(query); card.hidden = !show; if (show) visible++; });
-      setText('#result-count', `Showing ${visible} project${visible === 1 ? '' : 's'}`);
-      document.querySelector('#empty-state').hidden = visible !== 0;
-    };
-    const updateFilterButtons = () => filters.forEach((item) => { const active = item.dataset.filter === activeFilter; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
-    updateFilterButtons(); updateProjects();
-    filters.forEach((button) => button.addEventListener('click', () => {
-      activeFilter = button.dataset.filter;
-      const url = new URL(location.href);
-      if (activeFilter === 'All') url.searchParams.set('projects', 'all');
-      else url.searchParams.delete('projects');
-      history.replaceState(null, '', url);
-      updateFilterButtons(); updateProjects();
-    }));
-    search.addEventListener('input', updateProjects);
+  <script>
+    // Preserve the previous full-catalogue URL shared by older case studies.
+    if (new URLSearchParams(location.search).get('projects') === 'all') location.replace('/work/');
   </script>
 </Base>
