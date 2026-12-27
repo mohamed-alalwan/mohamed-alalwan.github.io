@@ -1,24 +1,32 @@
 ---
 import { site } from '../data/site';
 const nav = [
-  { href: '/#about', label: 'About' },
-  { href: '/#experience', label: 'Experience' },
-  { href: '/work/', label: 'Projects' },
-  { href: '/#education', label: 'Credentials' },
+  { id: 'about', label: 'About' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'education', label: 'Credentials' },
+  { id: 'contact', label: 'Contact' },
 ];
+const isWork = Astro.url.pathname.startsWith('/work');
 ---
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="/" aria-label={`${site.name}, home`}>
-      <span class="brand-text">Mohamed Alalwan</span>
+      <img class="brand-logo" src="/favicon.svg" alt="" width="43" height="43" />
     </a>
-    <nav aria-label="Main navigation" class="main-nav">
-      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+    <nav aria-label="Main navigation" class="main-nav desktop-nav">
+      {nav.map(item => <a href={`/#${item.id}`} data-nav-section={item.id} aria-current={isWork && item.id === 'projects' ? 'page' : undefined}>{item.label}</a>)}
     </nav>
     <div class="header-actions">
-      <a class="icon-link" href={site.github} target="_blank" rel="noopener noreferrer" aria-label="Mohamed Alalwan on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-github" /></svg></a>
-      <a class="icon-link" href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label="Mohamed Alalwan on LinkedIn" title="LinkedIn"><svg aria-hidden="true" focusable="false" class="icon"><use href="#icon-linkedin" /></svg></a>
+      <a class="header-cv outlined-action" href={site.cv} download="Mohamed_Alalwan_CV.pdf">Resume <svg aria-hidden="true" class="icon"><use href="#icon-download" /></svg></a>
       <button class="icon-link theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch theme"><svg aria-hidden="true" focusable="false" class="icon moon-icon"><use href="#icon-moon" /></svg><svg aria-hidden="true" focusable="false" class="icon sun-icon"><use href="#icon-sun" /></svg></button>
+      <details class="mobile-navigation">
+        <summary aria-label="Open navigation menu"><span class="menu-lines" aria-hidden="true"></span></summary>
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          {nav.map(item => <a href={`/#${item.id}`} data-nav-section={item.id} aria-current={isWork && item.id === 'projects' ? 'page' : undefined}>{item.label}</a>)}
+          <a class="outlined-action" href={site.cv} download="Mohamed_Alalwan_CV.pdf">Download CV <svg aria-hidden="true" class="icon"><use href="#icon-download" /></svg></a>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
@@ -30,7 +38,7 @@ const nav = [
     themeToggle.setAttribute('aria-label', `Switch to ${isLight ? 'dark' : 'light'} theme`);
     themeToggle.setAttribute('title', `Switch to ${isLight ? 'dark' : 'light'} theme`);
     themeToggle.setAttribute('aria-pressed', String(!isLight));
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', isLight ? '#f8f6f2' : '#151515');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', isLight ? '#f8f6f2' : '#141414');
   };
   updateThemeLabel();
   themeToggle?.addEventListener('click', () => {
@@ -38,11 +46,60 @@ const nav = [
     try { localStorage.setItem('portfolio-theme-v2', document.documentElement.classList.contains('theme-light') ? 'light' : 'dark'); } catch {}
     updateThemeLabel();
   });
-  matchMedia('(prefers-color-scheme: light)').addEventListener('change', (event) => {
+  matchMedia('(prefers-color-scheme: light)').addEventListener('change', event => {
     let choice = null;
     try { choice = localStorage.getItem('portfolio-theme-v2'); } catch {}
     if (choice === 'light' || choice === 'dark') return;
     document.documentElement.classList.toggle('theme-light', event.matches);
     updateThemeLabel();
   });
+
+  const mobileNavigation = document.querySelector<HTMLDetailsElement>('.mobile-navigation');
+  mobileNavigation?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { mobileNavigation.open = false; }));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileNavigation?.open) {
+      mobileNavigation.open = false;
+      mobileNavigation.querySelector('summary')?.focus();
+    }
+  });
+  matchMedia('(min-width: 901px)').addEventListener('change', event => {
+    if (event.matches && mobileNavigation) mobileNavigation.open = false;
+  });
+
+  if (location.pathname === '/') {
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-nav-section]')];
+    const sections = [...document.querySelectorAll<HTMLElement>('#about, #experience, #projects, #education, #contact')];
+    const header = document.querySelector<HTMLElement>('.site-header');
+    let currentId = '';
+    let scheduled = false;
+
+    function updateCurrentSection() {
+      scheduled = false;
+      const activationLine = Math.max((header?.getBoundingClientRect().bottom ?? 0) + 40, innerHeight * .2);
+      let current: HTMLElement | undefined = sections[0];
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= activationLine) current = section;
+      }
+      // At the bottom, the short contact footer cannot reach the activation line.
+      if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 6) current = sections.at(-1);
+      if (!current || current.id === currentId) return;
+      currentId = current.id;
+      for (const link of links) {
+        if (link.dataset.navSection === currentId) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+
+    function scheduleUpdate() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(updateCurrentSection);
+    }
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
+    window.addEventListener('hashchange', scheduleUpdate);
+    window.addEventListener('load', scheduleUpdate, { once: true });
+    scheduleUpdate();
+  }
 </script>
