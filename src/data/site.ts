@@ -4,7 +4,7 @@ export const site = {
   github: 'https://github.com/mohamed-alalwan',
   email: 'hello@mohamedalalwan.com',
   cv: '/Mohamed_Alalwan_CV.pdf',
-  headline: 'AI Engineering | Full-Stack Development | Business Analysis',
+  headline: 'AI Engineer | Full-Stack Developer | Business Analyst',
   summary: 'Mohamed Alalwan is a Bahrain-based technology professional with over three years of experience in AI engineering, full-stack development and business analysis, including client-facing and internal technology delivery at KPMG Bahrain.',
 } as const;
 
