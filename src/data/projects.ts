@@ -25,14 +25,14 @@ export const projects: Project[] = [
   },
   {
     id: 'penny-smart-scan', title: 'AI Smart Scan', year: '2026',
-    category: 'Professional', type: 'AI / full-stack', organization: 'penny.',
+    category: 'Professional', type: 'AI / full-stack', organization: 'Penny Software',
     summary: 'Invoice extraction and mismatch review inside a live procurement product.',
     contribution: 'I shipped AI Smart Scan for the Bill module. It extracts values from uploaded invoices and helps users check them against bill data already in the system. I worked across the Angular interface, backend APIs and Python AI service.',
     stack: ['Angular', 'NestJS', 'Python', 'REST APIs', 'Document AI'], caseStudy: '/work/ai-smart-scan/', monogram: 'AI',
   },
   {
     id: 'penny-offer-extraction', title: 'Vendor-offer extraction', year: '2026',
-    category: 'Professional', type: 'AI / product workflow', organization: 'penny.',
+    category: 'Professional', type: 'AI / product workflow', organization: 'Penny Software',
     summary: 'Extracting offer details from uploaded documents for RFQ responses.',
     contribution: 'I built document extraction for RFQ and vendor-offer submissions. Sellers can upload an offer, review the extracted information and use it to fill in the response.',
     stack: ['Angular', 'NestJS', 'Python', 'REST APIs', 'Document extraction'], caseStudy: '/work/vendor-offer-extraction/', monogram: 'RFQ',

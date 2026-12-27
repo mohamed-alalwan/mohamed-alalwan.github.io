@@ -2,15 +2,15 @@
 import { site } from '../data/site';
 const nav = [
   { href: '/#about', label: 'About' },
-  { href: '/#projects', label: 'Projects' },
   { href: '/#experience', label: 'Experience' },
+  { href: '/work/', label: 'Projects' },
+  { href: '/#education', label: 'Credentials' },
 ];
 ---
 <header class="site-header">
   <div class="shell header-inner">
     <a class="brand" href="/" aria-label={`${site.name}, home`}>
-      <span class="brand-mark" aria-hidden="true">M<span class="brand-slash">/</span></span>
-      <span class="brand-text">Mohamed<br />Alalwan</span>
+      <span class="brand-text">Mohamed Alalwan</span>
     </a>
     <nav aria-label="Main navigation" class="main-nav">
       {nav.map((item) => <a href={item.href}>{item.label}</a>)}
